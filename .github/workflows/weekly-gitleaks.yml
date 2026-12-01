@@ -12,7 +12,7 @@ permissions:
 jobs:
   secret-scan:
     name: Secret scan
-    uses: Pigbibi/PrGovernance/.github/workflows/gitleaks.yml@3fa5c60bad0631fa9ea6cefb0a52c911fdbdb542
+    uses: Pigbibi/PrGovernance/.github/workflows/gitleaks.yml@8c101340aa4c19e634b59ed146341ed8aee42238
     secrets: inherit
     with:
       full-history: true
