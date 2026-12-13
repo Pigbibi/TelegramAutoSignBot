@@ -12,7 +12,7 @@ permissions:
 jobs:
   secret-scan:
     name: Secret scan
-    uses: CodeGovernanceLab/PrGovernance/.github/workflows/gitleaks.yml@74fd39891d6b220325ced03864fff731cf805ba8 # v3.7.0
+    uses: CodeGovernanceLab/PrGovernance/.github/workflows/gitleaks.yml@0e827eb5ba2c52d919cc7e2b22b4f0abeb7d586b # v3.7.0
     secrets: inherit
     with:
       full-history: true
