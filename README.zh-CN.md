@@ -10,7 +10,7 @@
 
 1. 创建私有部署副本，检查[工作流](.github/workflows/main.yml)。
 2. 获取自己的 Telegram 应用凭据，在可信设备上生成 Telethon StringSession。
-3. 在 **Settings → Secrets and variables → Actions** 添加以下配置。
+3. 在 **Settings → Environments** 新建 `main-credentials`，只允许 `main` 分支使用。下面的 Secret 加到这个环境，Variable 加到 **Settings → Secrets and variables → Actions**。
 4. 运行 **Telegram Auto Sign**，并到 Telegram 对话中确认结果。
 
 | 配置 | 存储位置 | 用途 |
