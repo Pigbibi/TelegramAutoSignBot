@@ -10,7 +10,7 @@ This uses a user session, not the Telegram Bot API. A session string grants acco
 
 1. Create a private deployment copy and review the [workflow](.github/workflows/main.yml).
 2. Obtain your Telegram application credentials and create a Telethon StringSession on a trusted machine.
-3. Add the settings below to **Settings → Secrets and variables → Actions**.
+3. Under **Settings → Environments**, create `main-credentials` and limit it to the `main` branch. Add the secrets below to it, and the variable to **Settings → Secrets and variables → Actions**.
 4. Run **Telegram Auto Sign** and verify the conversations in Telegram.
 
 | Setting | Store as | Purpose |
