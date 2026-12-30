@@ -12,7 +12,7 @@ permissions:
 jobs:
   secret-scan:
     name: Secret scan
-    uses: CodeGovernanceLab/PrGovernance/.github/workflows/gitleaks.yml@58e5998aa93c82c245721cdf3b0bc9d6c416d816 # v3.13.0
+    uses: CodeGovernanceLab/PrGovernance/.github/workflows/gitleaks.yml@aecb44632375f1599463a0895ff037fa3420edb8 # v3.14.0
     secrets:
       SECRET_SCAN_BASELINE_B64: ${{ secrets.SECRET_SCAN_BASELINE_B64 }}
     with:
